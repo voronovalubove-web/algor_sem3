@@ -1,5 +1,4 @@
 package p3;
-//нихуя тут не работает
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
