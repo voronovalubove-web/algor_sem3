@@ -3,7 +3,8 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
-
+.idea
+algor_sem3.iml
 ### Eclipse ###
 .apt_generated
 .classpath
